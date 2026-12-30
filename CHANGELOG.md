@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [19.92.1] - 2026-12-30
+
+### Fixed
+
+- Update Maven wrapper from Maven 3.9.9 to 3.9.16, so that the build records its deployed files and its artifacts are mirrored again
+
 ## [19.92.0] - 2026-12-30
 
 ### Changed

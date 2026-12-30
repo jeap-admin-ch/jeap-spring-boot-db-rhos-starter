@@ -28,7 +28,7 @@
     <packaging>pom</packaging>
 
     <artifactId>jeap-spring-boot-db-rhos-starter-parent</artifactId>
-    <version>19.92.0-SNAPSHOT</version>
+    <version>19.92.1-SNAPSHOT</version>
     <name>${project.groupId}:${project.artifactId}</name>
 
     <parent>
